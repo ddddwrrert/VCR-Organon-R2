@@ -1,0 +1,10 @@
+{
+  "name": "vcr-organon-r2",
+  "version": "0.2.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "pack:runtime": "npm pack ./plugins/dsh-evolve-loop --pack-destination dist"
+  }
+}
